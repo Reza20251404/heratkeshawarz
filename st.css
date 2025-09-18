@@ -46,7 +46,7 @@ nav ul li a.active {
 /*بخش خوش آمد گویی*/
 .hero {
   height: 90vh;
-  background: url(Pictures/first\ background.JPG) no-repeat center center/cover;
+  background: url(first\ background.JPG) no-repeat center center/cover;
   color: rgb(11, 248, 43);
   text-align: center;
   display: flex;
@@ -260,3 +260,4 @@ button:hover {
 .contact-form button:hover {
   background-color: #1b5e20;
 }
+
